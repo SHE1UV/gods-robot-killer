@@ -1,0 +1,17 @@
+{
+ "name": "Gods Robot Killer",
+ "short_name": "Robot Killer",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "landscape",
+ "background_color": "#06121a",
+ "theme_color": "#06121a",
+ "icons": [
+  {
+   "src": "tex/ui/icon.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  }
+ ]
+}
